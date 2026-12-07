@@ -27,7 +27,7 @@
     "pinia-plugin-persistedstate": "4.7.1",
     "vue": "3.5.47",
     "vue-i18n": "11.4.25",
-    "vue-router": "5.5.3",
+    "vue-router": "5.6.1",
     "vuetify": "4.3.6",
     "webfontloader": "1.6.28"
   },
