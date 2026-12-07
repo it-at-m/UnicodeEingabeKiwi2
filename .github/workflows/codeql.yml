@@ -25,9 +25,9 @@ jobs:
     outputs:
       javascript-typescript-vue: ${{ steps.filter.outputs.javascript-typescript-vue }}
     steps:
-      - uses: it-at-m/lhm_actions/action-templates/actions/action-checkout@98e478bf72548f7526c1fa9a27218acb088ca850 # v1.7.1
+      - uses: it-at-m/lhm_actions/action-templates/actions/action-checkout@e09379ce5903563b0b9e30dde43a359119c1cf3a # v1.8.0
       - id: filter
-        uses: it-at-m/lhm_actions/action-templates/actions/action-filter@98e478bf72548f7526c1fa9a27218acb088ca850 # v1.7.1
+        uses: it-at-m/lhm_actions/action-templates/actions/action-filter@e09379ce5903563b0b9e30dde43a359119c1cf3a # v1.8.0
 
   codeql-javascript-typescript-vue:
     runs-on: ubuntu-latest
@@ -37,7 +37,7 @@ jobs:
     needs: codeql-check-changed-files
     if: github.ref_name == 'main' || needs.codeql-check-changed-files.outputs.javascript-typescript-vue == 'true'
     steps:
-      - uses: it-at-m/lhm_actions/action-templates/actions/action-codeql@98e478bf72548f7526c1fa9a27218acb088ca850 # v1.7.1
+      - uses: it-at-m/lhm_actions/action-templates/actions/action-codeql@e09379ce5903563b0b9e30dde43a359119c1cf3a # v1.8.0
         with:
           codeql-language: javascript-typescript
           codeql-query: ${{ env.analysis-query }}
