@@ -25,7 +25,7 @@
     "graphemer": "1.4.0",
     "pinia": "4.1.1",
     "pinia-plugin-persistedstate": "4.7.1",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-i18n": "11.5.2",
     "vue-router": "5.7.7",
     "vuetify": "4.4.1",
